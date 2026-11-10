@@ -1,4 +1,3 @@
-HAFAZA MAIN FRAME
 HAFAZA is a comprehensive, full-stack server security and unified threat management suite designed to protect enterprise web hosting environments, custom application servers, and standalone infrastructure. Evolved from a hardened stateful firewall core, HAFAZA provides modular, automated protection against brute-force attacks, port floods, and unauthorized access while giving system administrators total visibility through real-time telemetry.
 
 Core Capabilities:
